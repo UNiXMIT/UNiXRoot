@@ -192,4 +192,4 @@ Changes to existing NPCs after session 1 (as reported by the GM), plus the new N
 | Place | Look and feel | Use it for |
 |---|---|---|
 | **La Généreuse** (borrowed sloop, working name) | Small, patched, very clean. A winch and block-and-tackle on deck | The party's base for the search |
-| **The Grand Lake search areas** | Drowned Pines, Heron's Narrows, Black Hollow, Gull Shoals, Wrack Beach | See `10-lake-map-key.md` |
+| **The Grand Lake search areas** | Drowned Pines, Heron's Narrows, Black Hollow (Wrack Beach is a GM-only detail) | See `10-lake-map-key.md` |

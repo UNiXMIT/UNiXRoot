@@ -122,34 +122,31 @@ It is a **tool and a stage**, not a character sheet. Keep it very simple:
 
 ### The setup
 - **Astrid's route chart (module-adjacent, added):** three **possible routes** the *Wavebreaker* might have sailed before the pirates found her. The courier was on a **top-secret mission**, so the Marquisate itself is not sure which one it took.
-- **Daisy's notes (module, expanded):** she used gossip, the currents and the debris to narrow it down. Her points, which the players can read:
-  - Wreckage and the crew's bodies washed up on **Wrack Beach**.
-  - The current in that stretch runs **north-west to south-east**.
-  - The pirates attacked "in broad daylight". The courier **ran for deeper water** and the crew **scuttled** her.
-  - That means the wreck is **deep**, **up-current** of Wrack Beach, and **close to where the three routes cross**.
-- **The player map** (`assets/images/GrandLakeMap-players.png`) shows **four search areas**. Hand it out and ask: **"Where do you check first?"**
+- **Daisy's notes (module, expanded):** she used gossip, the currents and the debris to narrow the search to **three areas**. Wreckage and remains washed up on the beaches south of the Cove (module), the pirates attacked "in broad daylight", and the crew **scuttled** the courier in deep water. **She does not say which area is right.** Each has a reason to look and a reason to worry (table below). Keep the **current direction** and **where the bodies washed up** as GM-only clues to hand out later.
+- **The player map** (`assets/images/GrandLakeMap-players.png`) shows **three search areas** on purpose, **one on each of Montague's three routes** (North: Heron's Narrows, Middle: the Black Hollow, South: the Drowned Pines), with **no arrows, depths or wreck marks**. Hand it out and ask: **"Where do you check first?"**
 
 ### The choice that matters
-The module gives **no exact wreck location**. The real one is **the east lip of the Black Hollow (site 3)**. We want the choice to feel real, so:
+The module gives **no exact wreck location**. The real one is **the east lip of the Black Hollow (site 2, on the Middle Route)**. We want the choice to feel real, so:
 
 > **No wrong choice. Every stop teaches the party something and costs them something.** The order changes **who they meet**, **how risky it is**, and **which clue they hold when they reach the Hollow**.
 
 The GM should say aloud after each stop: "That narrows it. The routes cross **here**."
 
-### The four search areas
+### The three search areas
 
-| # | Area | What it is | What they can do there | Complication (pick one) | Clue they leave with |
-|---|---|---|---|---|---|
-| **1** | **The Drowned Pines** | A flooded forest on the **north shore**. Treetops stand out of the water; trunks under it | Ranger: **Read a Tense Situation**. Harrier: **Parkour** across the branches. Anyone can search with **Deepwater Recovery** (no yes for shallow, a yes for threat-free if nobody is near) | **Snags:** a diver gets tangled (Deepwater Recovery 7-9 or miss). **Or** an **Alliance patrol** hides in the trees | A broken **Marquisate sailor's cap** and a snapped boom. *Someone came through here wounded.* It points **south and out to open water** |
-| **2** | **Heron's Narrows** | A **fast channel** between the north peninsula and **Cormorant Rock** | Harrier: **Swinging Ship to Ship** if the patrol closes. Tinker: **Jury Rig** a drag net. Anyone: Read a Tense Situation (current, rocks) | **The current is strong.** Mark one **Hull** box, or a PC marks exhaustion steering. **Or** a **Marquisate patrol** wants to know why the party is here | **Pirate grenade scars** on the rock and blackened wood. *This is where the courier first fought.* It points **south-west toward the deep** |
-| **3** | **The Black Hollow** | **Deep, cold, dark** open water mid-lake | **Deepwater Recovery** with the **rig** (see section 6). Figure Someone Out and Read a Tense Situation on the divers' nerves | **Both factions' boats** are searching. See section 5 | **The Wavebreaker** (east lip). This is the real site |
-| **4** | **Gull Shoals** | **Sandbars and shallow water** south of the Cove, near **Wrack Beach** | **Easy:** shallow (+1) and often threat-free (+1). A good place to **teach the Deepwater Recovery move** on a gentle roll | **Grounding:** mark one **Hull** box if they hurry. **Or** an Alliance fisherman offers to **trade information** for a favour | A **lifeboat** with the **Wavebreaker's name** painted on its stern. *They abandoned ship near here.* It points **north-west to the Hollow** |
+| # | Area | Why look here | Why worry | What they can do there | Complication (pick one) | Clue they leave with |
+|---|---|---|---|---|---|---|
+| **1** | **Heron's Narrows** (by Cormorant Rock, on the North Route) | Fishermen **heard grenades** here on the day of the attack | The **current is strong** and would have swept anything away. A **Marquisate patrol** sits here | Harrier: **Swinging Ship to Ship** if the patrol closes. Tinker: **Jury Rig** a drag net. Anyone: Read a Tense Situation | **The current is strong:** mark one **Hull** box, or a PC marks exhaustion steering. **Or** a **Marquisate patrol** wants to know why the party is here | **Pirate grenade scars** on the rock and blackened wood. *The courier first fought here.* Points **south-west toward the deep**. GM-only: **Wrack Beach** is where the **bodies** washed up |
+| **2** | **The Black Hollow** (open water, on the Middle Route) | The **only water deep enough** to scuttle a ship | **Deep, cold and dark.** **Both factions** are searching it, and you need the **rig** | **Deepwater Recovery** with the **rig** (see section 6). Figure Someone Out and Read a Tense Situation on the divers' nerves | **Both factions' boats** are searching. See section 5 | **The Wavebreaker** (east lip). This is the real site |
+| **3** | **The Drowned Pines** (a flooded bay on the south shore, on the South Route) | Marquisate scouts saw **sailors' caps floating** among the trees | A courier would hardly **hide in a swamp**. It is shallow, and **Alliance boats** lurk in the bay | **The gentle dive:** water among the trunks is **shallow (+1)** and may be **threat-free (+1)**, so use it to **teach Deepwater Recovery**. Ranger: Read a Tense Situation. Harrier: Parkour across the branches | **Snags:** a diver gets tangled (7-9 or miss). **Or** an **Alliance patrol** hides in the trees | A **Marquisate sailor's cap** and a snapped boom. *Someone came through wounded.* Points **north-west, out to open water**. GM-only: the **current runs north-west to south-east**, so the caps **drifted here** from the Hollow |
+
+**What the players see:** only the **"Why look here"** column (as rumors from Daisy and Montague's scouts) plus their own judgment. Give the **"Why worry"** column when they ask Daisy or Read a Tense Situation. **No area is obviously right.** The Hollow is the logical guess, but it is the most dangerous, so a cautious table may test the others first.
 
 ### Daisy's guidance (what she says if asked)
-Do not tell them which is right. Daisy ranks them by likelihood, in her fast, eager voice:
+Do not tell them which is right. Daisy weighs them in her fast, eager voice:
 - "The **Hollow** is where I'd bet my workshop. It's also where I'd drown."
-- "**Gull Shoals** is the safe place to practice."
-- "**The Narrows** and **the Pines** are where I'd put our rivals."
+- "The **Pines** are the safe place to practice, if you don't mind branches."
+- "**The Narrows** is where the fighting started. I'd put our rivals there."
 
 ### The clock: "The lake gets crowded"
 See the card. In short, tick a box each time **time passes** (a search stop), a **roll misses**, or a scene **drags**.
@@ -267,7 +264,7 @@ This is **the choice** of session 2. Offer it plainly: **"The cargo is on deck. 
 |---|---|
 | **0:00** | Players recap (they tell it). Name the ship. Ask each: "What does your character want next?" |
 | **0:10** | **Boarding scene.** Montague, Daisy, the rig, **Bosun Pike**. Hand out the **player map**. **Ask: where first?** |
-| **0:20** | **First stop.** Teach **Deepwater Recovery** on a gentle roll (Gull Shoals is easiest). First **clock** tick |
+| **0:20** | **First stop.** Teach **Deepwater Recovery** on a gentle roll (the Drowned Pines are the gentlest). First **clock** tick |
 | **0:45** | **Second stop** or **rival appears** (clock 2 or 3). Clue narrows the search. **Skirmish or parley** |
 | **1:05** | **The Hollow.** The dive. Divers, winch, lookouts |
 | **1:35** | **The chest comes up.** Rivals arrive. **Choice time** |

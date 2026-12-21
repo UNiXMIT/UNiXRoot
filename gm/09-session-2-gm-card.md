@@ -29,14 +29,13 @@
 
 **Short on time?** Two stops at most. Tick the clock on every stop and every miss. Skip the second stop and let the rival appear at the first.
 
-## The four search areas (any order, no wrong choice)
+## The three search areas (any order, no wrong choice)
 
-| # | Area | Challenge | Clue left behind |
-|---|---|---|---|
-| 1 | **Drowned Pines** (north shore) | Snags or an Alliance patrol hiding | Sailor's cap and a snapped boom: south, out to open water |
-| 2 | **Heron's Narrows** (by Cormorant Rock) | Fast current (Hull) or a Marquisate patrol | Grenade scars on the rock: south-west toward the deep |
-| 3 | **Black Hollow** (deep, mid-lake) | Dive with the rig. Both factions searching | **The wreck, east lip. The real site** |
-| 4 | **Gull Shoals** (shallows near Wrack Beach) | Easy dive (shallow + often threat-free). Grounding (Hull) | Lifeboat with the *Wavebreaker's* name: north-west to the Hollow |
+| # | Area | Why look / why worry | Challenge | Clue left behind |
+|---|---|---|---|---|
+| 1 | **Heron's Narrows** (North Route) | Grenades heard / strong current, patrol | Fast current (Hull) or a Marquisate patrol | Grenade scars: south-west toward the deep. *GM: bodies washed up at Wrack Beach* |
+| 2 | **Black Hollow** (Middle Route) | Only water deep enough / dangerous, watched, needs the rig | Dive with the rig. Both factions searching | **The wreck, east lip. The real site** |
+| 3 | **Drowned Pines** (south shore bay, South Route) | Caps seen floating / a courier would not hide in a swamp | **Gentle dive** (shallow, maybe threat-free): teach the move. Snags or an Alliance patrol | Sailor's cap, snapped boom: north-west, out to open water. *GM: current runs NW to SE, so the caps drifted here from the Hollow* |
 
 After each stop say: **"That narrows it. The routes cross here."**
 

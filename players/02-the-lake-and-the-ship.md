@@ -23,8 +23,8 @@ The Marquisate has **lent** you a small sloop, ***La Généreuse*** *(working na
 
 ## What you hold
 - **Montague's route chart:** three **possible routes** the Wavebreaker might have taken.
-- **Daisy's notes:** wreckage and bodies washed up at **Wrack Beach**; the **current runs north-west to south-east**; the courier **ran for deeper water** before it was scuttled.
-- **The lake map** (`assets/images/GrandLakeMap-players.png`): four **search areas** to choose from. The wreck is **not marked**.
+- **Daisy's notes:** the pirates attacked the courier in broad daylight and the crew **scuttled her in deep water**. Scouts and fishermen have rumors about each of the **three** search areas, but **no one agrees where she lies**.
+- **The lake map** (`assets/images/GrandLakeMap-players.png`): **three search areas** to choose from: one on each route: Heron's Narrows (North), the Black Hollow (Middle) and the Drowned Pines (South). The wreck is **not marked**, and neither are depths or currents.
 - **The diving rig** (carried by the **Tinker**): a gleaming, untested brass-and-leather suit.
 
 ## How a dive works (**Deepwater Recovery**)

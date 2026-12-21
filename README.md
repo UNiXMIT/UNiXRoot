@@ -66,7 +66,7 @@ Working title (ours): **"The Night the Cove Nearly Burned"**.
 - Burning-ship opener, three leads, and the cart showdown are our structure, not the module's.
 - Teasers avoid the bomb, hospital, spy, Saffron and Kell secrets.
 - **Session 2 crisis (ours, added):** the Wavebreaker carries the **payroll chest and a hidden armoury** (12 crates). If the **Alliance lifts the cargo first, war starts and the Cove's people are at risk** (the module's frontal-assault outcome). Failure is a story: session 3 opens with boats massing. Ways to win include sabotage and talking Nan Wickett down.
-- **Session 2 spine (ours):** borrow a Marquisate sloop, choose which of **four lake search areas** to check first (no wrong choice), run a **4-box clock** (the lake gets crowded), dive for the **Wavebreaker** at the **east lip of the Black Hollow**, then choose who gets the chest.
+- **Session 2 spine (ours):** borrow a Marquisate sloop, choose which of **three lake search areas** to check first (no wrong choice), run a **4-box clock** (the lake gets crowded), dive for the **Wavebreaker** at the **east lip of the Black Hollow**, then choose who gets the chest.
 - **The ship** is working-named ***La Généreuse*** until the table picks a name. It has a simple **4-box Hull track** and a Marquisate crew member, **Bosun Tamsin Pike (added)**.
 - **The chest** is **30-Value (added)**; the **20% bounty** is **6-Value** from whoever receives it. **Daisy** takes **half** of the party's share (module's 50/50).
 - **Rivals (added):** **Nan Wickett** (Alliance, the *Gannet*) and **Lieutenant Verrine** (Marquisate patrol).
