@@ -59,4 +59,4 @@ Use these only to **tick the clock** or explain a shadowing boat; do not track h
 - Keep the **Black Hollow** in the middle of the lake so every route can plausibly pass it.
 - **Gull Shoals** is the **easy first stop**; use it to teach the dive move.
 - **Do not draw the wreck** on anything the players hold.
-- To change geography, edit `/assets/images/GrandLakeMap-*.svg` (the files are plain text) and re-export a PNG.
+- The maps are drawn in a woodcut, aged-parchment style to match the Wanted poster. The PNGs (2304 px wide) are for printing and sharing. The `.svg` files keep all text as outlines, so they look the same on any device. To move a label or change the geography, ask Claude to regenerate both maps.
