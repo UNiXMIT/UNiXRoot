@@ -147,3 +147,49 @@ If the squad numbers feel like too much bookkeeping, use the core **small mob**:
 | **Wreck of the Wavebreaker** | On its side on the lake bed. Gaping hull hole. Dark, crushing pressure. Documents in the captain's quarters aft | Treasure thread |
 | **Daisy's Workshop** | Windowless shed by the pier, chaos plus an immaculate workbench and tool rack. Oil lamp. A simple padlock | Gadgets, diving rig |
 | **Marquisate-funded hospital** (not detailed in the module) | Shared by all townsfolk. An entire sailor company is quarantined with **Cuttlefish Cough** | Climax location (see adventure guide) |
+
+## Session 2 additions and changes **(added)**
+
+Changes to existing NPCs after session 1 (as reported by the GM), plus the new NPCs for the lake. Full use is in `08-session-2-plan.md`.
+
+### Changes after session 1
+| NPC | Change |
+|---|---|
+| **Aiden Birch** | Stopped by a **sleep dart**. Now **safe with Daisy** in her workshop. Ashamed, curious, grateful |
+| **Daisy Delaware** | The **diving rig** is finished (the Tinker helped) and **given to the Tinker**. Still wants her **50/50 split** |
+| **Astrid Montague** | Grateful. Owes the party a **favour**. Gave a **route chart** of the Wavebreaker. Lent a **ship**. **Warns them** that the Wavebreaker also carried an **armoury** and that an Alliance win means **war in the Cove** |
+| **Kell Sweetgrass** | The party knows he is **Captain Sparrowhawk** and that he **never wanted anyone hurt** |
+
+### New NPCs
+| NPC | Faction | Role | Wants | Fears |
+|---|---|---|---|---|
+| **Bosun Tamsin Pike** | Marquisate | Gruff sailor who sails *La Généreuse* | Ship back in one piece | Mutiny, Montague |
+| **Nan Wickett** | Alliance | Rabbit fisherman, skipper of the *Gannet* | The chest for the Alliance, no deaths | Being blamed |
+| **Lieutenant Verrine** | Marquisate | Harried cat commanding a patrol sloop | Escort the treasure home | Looking foolish |
+
+### Bosun Tamsin Pike (Marquisate sailor)
+- **Description:** weathered face, an enormous coil of rope on one shoulder, a salt-stiff coat.
+- **Truth:** she has sailed under Montague for years and respects her. She **likes the party more than she says**.
+- **Drive:** to bring the ship back safe.
+- **Tracks:** default denizen **1 / 1 / 1 / 1**. Not a fighter.
+- **Moves:** Haul the right line at the right moment. Read the weather. Report to the Commandant.
+
+### Nan Wickett (Alliance fishing captain)
+- **Description:** stout rabbit, sunburnt ears, a battered oilskin hat, a patched boat called the *Gannet*.
+- **Truth:** loves the lake, distrusts cats, does **not** want anyone killed. A better sailor than a fighter.
+- **Drive:** to find the chest for the Alliance.
+- **Tracks (lieutenant):** **2 / 2 / 3 / 3**. Her crew is a **small mob** (3 of each, x2 harm, Alliance squad hits for 2).
+- **Moves:** Plot a course through trouble. Call the fleet by lantern. Break formation to save someone.
+
+### Lieutenant Verrine (Marquisate patrol officer)
+- **Description:** a thin, harried cat in a spotless coat, always checking a pocket watch.
+- **Truth:** terrified of failing Montague. Will play by the book, **unless the book is plainly wrong**.
+- **Drive:** to bring the treasure back to the fort.
+- **Tracks (lieutenant):** **2 / 2 / 3 / 3**. His crew is a **small mob** (3 of each, x2 harm, Marquisate squad hits for 3).
+- **Moves:** Quote regulations. Call for reinforcements. Hesitate at the wrong moment.
+
+### New places
+| Place | Look and feel | Use it for |
+|---|---|---|
+| **La Généreuse** (borrowed sloop, working name) | Small, patched, very clean. A winch and block-and-tackle on deck | The party's base for the search |
+| **The Grand Lake search areas** | Drowned Pines, Heron's Narrows, Black Hollow (Wrack Beach is a GM-only detail) | See `10-lake-map-key.md` |

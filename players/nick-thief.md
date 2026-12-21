@@ -59,3 +59,11 @@ You've heard a **rumor**: a Marquisate courier ship went down carrying **somethi
 - At **7-9** you **succeed** but mark **exhaustion or a risk** (detection, evidence). Pick the cheaper cost.
 - **Nose for Gold** gives you **free info** on every Read or Figure Out.
 - Your **Might** is weak (-1). Avoid straight fights. **Confuse Senses** or slip away.
+
+## After Session 1 (update before session 2)
+
+- **Reputation with the Marquisate:** went up by **+1** after Commandant Montague saw you save the hospital. Add it to your reputation sheet.
+- **New weapon from the Marquisate fort:** a **generic Marquisate-issue weapon**. Write its name, range and harm on your sheet (no special tags).
+- **A favour from Astrid Montague** is shared by the whole party. Ask for it at the right moment (no roll for the first reasonable favour) *(GM confirms)*
+- **Shared knowledge:** you know who Captain Sparrowhawk really is.
+- **Advancement:** check your drives and advance if you met one.

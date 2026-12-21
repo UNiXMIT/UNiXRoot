@@ -59,3 +59,11 @@ You've camped in the **rocky, old-growth woods** along the lake's eastern shore.
 - You're **terrible at charm** (-1). Let someone else talk.
 - **Sneak/Hide** is your bread and butter. **Silent Paws** saves you from a miss, but costs 2 exhaustion. Use it only when it matters.
 - Your **Poisons and Antidotes** are a surprising tool. Think about what you could brew.
+
+## After Session 1 (update before session 2)
+
+- **Reputation with the Marquisate:** went up by **+1** after Commandant Montague saw you save the hospital. Add it to your reputation sheet.
+- **New weapon from the Marquisate fort:** a **generic Marquisate-issue weapon**. Write its name, range and harm on your sheet (no special tags).
+- **A favour from Astrid Montague** is shared by the whole party. Ask for it at the right moment (no roll for the first reasonable favour) *(GM confirms)*
+- **Shared knowledge:** you know who Captain Sparrowhawk really is.
+- **Advancement:** check your drives and advance if you met one.

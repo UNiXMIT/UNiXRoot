@@ -31,8 +31,12 @@ Before answering anything, read the repo from that URL:
    - gm/05-character-hooks.md : per-character hooks and ties
    - gm/06-gm-at-the-table-card.md : one-page printable GM card (clock, NPCs, clues, escalations)
    - gm/07-map-key.md : town map key (spoiler-free player part and GM part)
-   - players/ : player-facing how-to-play, Woodland and Cove primer, and six character sheets (Marline/Adventurer, Michelle/Harrier, Ben/Ranger, Noah/Tinker, Katie/Arbiter, Nick/Thief)
-   - teasers/teasers.md : spoiler-free group chat teasers
+   - gm/08-session-2-plan.md : session 2 plan (the Wavebreaker hunt: ship, search areas, clock, rivals, dive, choice)
+   - gm/09-session-2-gm-card.md : one-page printable GM card for session 2
+   - gm/10-lake-map-key.md : Grand Lake map key (spoiler-free player part and GM part)
+   - players/ : player-facing how-to-play, Woodland and Cove primer, session 2 lake and ship briefing, and six character sheets (Marline/Adventurer, Michelle/Harrier, Ben/Ranger, Noah/Tinker, Katie/Arbiter, Nick/Thief)
+   - teasers/teasers.md and teasers/teasers-session-2.md : spoiler-free group chat teasers
+   - assets/images/ : the Bertram's Cove town map and the Grand Lake maps (GrandLakeMap-players is spoiler-free; GrandLakeMap-GM is GM only)
    - assets/pdfs/ : official source material (Bertram's Cove module, reference sheet, playbooks, play materials). Read these only if a question needs them and you can open PDFs.
 
 Then confirm briefly that you have read the files, list any you could not access, and wait for my questions. If you cannot open the repo at all, tell me why (for example, private repo or browsing disabled) instead of guessing its contents.
