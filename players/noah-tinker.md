@@ -62,3 +62,12 @@ You've traded letters with **Daisy Delaware**, the Cove's dockmaster, who writes
 - **Toolbox** is a negotiation with the GM: ask "What would I need?" and the GM names the conditions.
 - You're not a fighter. Use **Help or Interfere** and **Disable Device** to be useful.
 - If you find a **trap**, **mechanism**, or **lock**, you're probably the answer.
+
+## After Session 1 (update before session 2)
+
+- **Reputation with the Marquisate:** went up by **+1** after Commandant Montague saw you save the hospital. Add it to your reputation sheet.
+- **New weapon from the Marquisate fort:** a **generic Marquisate-issue weapon**. Write its name, range and harm on your sheet (no special tags).
+- **A favour from Astrid Montague** is shared by the whole party. Ask for it at the right moment (no roll for the first reasonable favour) *(GM confirms)*
+- **The diving rig (new):** Daisy finished it with your help and gave it to you. **+3 ongoing to Deepwater Recovery; a miss costs only 1 exhaustion.** Only one diver wears it at a time. Counts as **1 Load** (a bulky suit) *(GM confirms)*.
+- **Shared knowledge:** you know who Captain Sparrowhawk really is.
+- **Advancement:** check your drives and advance if you met one.

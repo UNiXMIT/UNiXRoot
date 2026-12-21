@@ -59,3 +59,11 @@ You have a sibling in the Cove, **Bill "Hookpaw" Hayward**, a hard-fisted squirr
 - **Swinging Ship to Ship** (a special rule in this adventure) is your spotlight (roll **Finesse**).
 - Remember: at **7-9** you succeed with a cost. Don't fear it.
 - You're not great at reading people or situations (Cunning -1). Ask a teammate.
+
+## After Session 1 (update before session 2)
+
+- **Reputation with the Marquisate:** went up by **+1** after Commandant Montague saw you save the hospital. Add it to your reputation sheet.
+- **New weapon from the Marquisate fort:** a **generic Marquisate-issue weapon**. Write its name, range and harm on your sheet (no special tags).
+- **A favour from Astrid Montague** is shared by the whole party. Ask for it at the right moment (no roll for the first reasonable favour) *(GM confirms)*
+- **Shared knowledge:** you know who Captain Sparrowhawk really is.
+- **Advancement:** check your drives and advance if you met one.

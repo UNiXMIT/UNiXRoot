@@ -62,3 +62,11 @@ Start with the blanks below, then note your background answers.
 - You're **fragile in a fight** (Might -1). Parry, talk, and let friends fight.
 - **Help** your allies (mark exhaustion for +1).
 - Remember **Fast Friends** on an important NPC you just met.
+
+## After Session 1 (update before session 2)
+
+- **Reputation with the Marquisate:** went up by **+1** after Commandant Montague saw you save the hospital. Add it to your reputation sheet.
+- **New weapon from the Marquisate fort:** a **generic Marquisate-issue weapon**. Write its name, range and harm on your sheet (no special tags).
+- **A favour from Astrid Montague** is shared by the whole party. Ask for it at the right moment (no roll for the first reasonable favour) *(GM confirms)*
+- **Shared knowledge:** you know who Captain Sparrowhawk really is.
+- **Advancement:** check your drives and advance if you met one.
